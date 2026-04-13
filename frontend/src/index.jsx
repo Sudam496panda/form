@@ -9,7 +9,7 @@ function App() {
     e.preventDefault();
 
     try {
-      const response = await axios.post("http://localhost:5000/submit", {
+      const response = await axios.post("https://form-1-bsoo.onrender.com/submit", {
         name: name,
         email: email,
       });
